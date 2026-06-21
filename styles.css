@@ -13,6 +13,7 @@ body {
 .label {
     border: 2px solid black;
     width: 270px;
+    max-width: 90%;
     margin: 20px auto;
     padding: 0 7px;
 }
